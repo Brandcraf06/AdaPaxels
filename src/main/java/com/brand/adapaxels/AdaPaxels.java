@@ -15,12 +15,9 @@ public class AdaPaxels implements ModInitializer {
 
     @Override
     public void onInitialize() {
-        new Paxels();
         Paxels.init();
-        new AdaPaxelsItems();
         AdaPaxelsItems.init();
         AdaPaxelsItemGroup.init();
-
     }
 
     public static Identifier id(String name) {
