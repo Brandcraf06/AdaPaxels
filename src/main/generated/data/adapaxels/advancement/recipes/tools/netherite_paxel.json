@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "adapaxels:netherite_paxel"
+        "recipes": "adapaxels:netherite_paxel"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

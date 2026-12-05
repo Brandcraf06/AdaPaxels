@@ -1,17 +1,17 @@
 package com.brand.adapaxels.content.paxels;
 
 
-import com.brand.adapaxels.AdaPaxels;
-import com.brand.adapaxels.content.AdapaxelsItemGroup;
-import com.brand.adapaxels.content.paxels.base.PaxelItem;
+import com.brand.adapaxels.content.AdaPaxelsIds;
+import com.brand.adapaxels.content.AdaPaxelsItemGroup;
+import com.brand.adapaxels.tags.APBlockTags;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ToolMaterial;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -20,13 +20,13 @@ import java.util.function.Function;
 public class Paxels {
 
     public static final List<Item> items = new ArrayList<>();
-    public static Item WOOD = register(PaxelsMaterials.WOOD, 1, -2.8f, "wooden");
-    public static Item STONE = register(PaxelsMaterials.STONE, 1, -2.8f, "stone");
-    public static Item COPPER = register(PaxelsMaterials.COPPER, 1, -2.8f, "copper");
-    public static Item IRON = register(PaxelsMaterials.IRON, 1, -2.8f, "iron");
-    public static Item GOLDEN = register(PaxelsMaterials.GOLD, 1, -2.8f, "golden");
-    public static Item DIAMOND = register(PaxelsMaterials.DIAMOND, 1, -2.8f, "diamond");
-    public static Item NETHERITE = register(PaxelsMaterials.NETHERITE, 1, -2.8f, "netherite", true);
+    public static Item WOOD = register(AdaPaxelsIds.WOODEN_PAXEL, paxel(new Item.Properties().cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_ITEMS_LARGE), PaxelsMaterials.WOOD, 1.0F, -2.8F));
+    public static Item STONE = register(AdaPaxelsIds.STONE_PAXEL, paxel(PaxelsMaterials.STONE, 1.0F, -2.8F));
+    public static Item COPPER = register(AdaPaxelsIds.COPPER_PAXEL, paxel(PaxelsMaterials.COPPER, 1, -2.8f));
+    public static Item IRON = register(AdaPaxelsIds.IRON_PAXEL, paxel(PaxelsMaterials.IRON, 1, -2.8f));
+    public static Item GOLDEN = register(AdaPaxelsIds.GOLDEN_PAXEL, paxel(PaxelsMaterials.GOLD, 1, -2.8f));
+    public static Item DIAMOND = register(AdaPaxelsIds.DIAMOND_PAXEL, paxel(PaxelsMaterials.DIAMOND, 1, -2.8f));
+    public static Item NETHERITE = register(AdaPaxelsIds.NETHERITE_PAXEL, paxel(new Item.Properties().fireResistant(), PaxelsMaterials.NETHERITE, 1, -2.8f));
     public static Item VIBRANIUM;
     public static Item ADAMANTIUM;
     public static Item NETHER_BRICK;
@@ -41,30 +41,30 @@ public class Paxels {
 
         // Adabranium https://www.curseforge.com/minecraft/mc-mods/adabranium
         if (isModLoaded("adabranium")) {
-            VIBRANIUM = register(PaxelsMaterials.VIBRANIUM, 1, -2.8f, "vibranium");
-            ADAMANTIUM = register(PaxelsMaterials.ADAMANTIUM, 1, -2.8f, "adamantium");
-            NETHER_BRICK = register(PaxelsMaterials.NETHER_BRICK, 1, -2.8f, "nether", true);
+            VIBRANIUM = register(AdaPaxelsIds.VIBRANIUM_PAXEL, paxel(PaxelsMaterials.VIBRANIUM, 1, -2.8f));
+            ADAMANTIUM = register(AdaPaxelsIds.ADAMANTIUM_PAXEL, paxel(PaxelsMaterials.ADAMANTIUM, 1, -2.8f));
+            NETHER_BRICK = register(AdaPaxelsIds.NETHER_PAXEL, paxel(new Item.Properties().fireResistant(), PaxelsMaterials.NETHER_BRICK, 1, -2.8f));
         }
 
         // Tech Reborn https://www.curseforge.com/minecraft/mc-mods/techreborn
         if (isModLoaded("techreborn")) {
-            BRONZE = register(PaxelsMaterials.BRONZE, -2, -2.8f, "bronze");
-            RUBY = register(PaxelsMaterials.RUBY, -2, -2.8f, "ruby");
-            SAPPHIRE = register(PaxelsMaterials.SAPPHIRE, -2, -2.8f, "sapphire");
-            PERIDOT = register(PaxelsMaterials.PERIDOT, -2, -2.8f, "peridot");
+            BRONZE = register(AdaPaxelsIds.BRONZE_PAXEL, paxel(PaxelsMaterials.BRONZE, -2, -2.8f));
+            RUBY = register(AdaPaxelsIds.RUBY_PAXEL, paxel(PaxelsMaterials.RUBY, -2, -2.8f));
+            SAPPHIRE = register(AdaPaxelsIds.SAPPHIRE_PAXEL, paxel(PaxelsMaterials.SAPPHIRE, -2, -2.8f));
+            PERIDOT = register(AdaPaxelsIds.PERIDOT_PAXEL, paxel(PaxelsMaterials.PERIDOT, -2, -2.8f));
         }
 
         // Enderite Mod https://www.curseforge.com/minecraft/mc-mods/enderite-mod-for-fabric
         if (isModLoaded("enderitemod")) {
-            ENDERITE = register(PaxelsMaterials.ENDERITE, 1, -2.8f, "enderite", true);
+            ENDERITE = register(AdaPaxelsIds.ENDERITE_PAXEL, paxel(new Item.Properties().fireResistant(), PaxelsMaterials.ENDERITE, 1, -2.8f));
         }
 
         // DragonLoot https://www.curseforge.com/minecraft/mc-mods/dragonloot
         if (isModLoaded("dragonloot")) {
-            DRAGON = register(PaxelsMaterials.DRAGON, 1, -2.8f, "dragon", true);
+            DRAGON = register(AdaPaxelsIds.DRAGON_PAXEL, paxel(new Item.Properties().fireResistant(), PaxelsMaterials.DRAGON, 1, -2.8f));
         }
 
-        CreativeModeTabEvents.modifyOutputEvent(AdapaxelsItemGroup.ADAPAXELS_GROUP).register(content -> {
+        CreativeModeTabEvents.modifyOutputEvent(AdaPaxelsItemGroup.ADAPAXELS_GROUP).register(content -> {
             for (Item item : items) {
                 content.accept(item);
             }
@@ -75,25 +75,21 @@ public class Paxels {
         return FabricLoader.getInstance().isDevelopmentEnvironment() || FabricLoader.getInstance().isModLoaded(id);
     }
 
-    public static Item register(Function<Item.Properties, Item> factory, String materialname, boolean isFireproof) {
-        Item.Properties settings = new Item.Properties();
-        if (isFireproof)
-            settings = settings.fireResistant();
-        Item item = register(ResourceKey.create(Registries.ITEM, AdaPaxels.id(materialname + "_paxel")), factory, settings);
-        items.add(item);
-        return item;
+    public static Item.Properties paxel(Item.Properties properties, ToolMaterial material, float attackDamageBaseline, float attackSpeedBaseline) {
+        return material.applyToolProperties(properties, APBlockTags.MINEABLE_WITH_PAXEL, attackDamageBaseline, attackSpeedBaseline, 0.0F);
+    }
+
+    public static Item.Properties paxel(ToolMaterial material, float attackDamageBaseline, float attackSpeedBaseline) {
+        return paxel(new Item.Properties(), material, attackDamageBaseline, attackSpeedBaseline);
+    }
+
+    public static Item register(ResourceKey<Item> id, Item.Properties properties) {
+        return register(id, PaxelItem::new, properties);
     }
 
     public static Item register(ResourceKey<Item> key, Function<Item.Properties, Item> factory, Item.Properties settings) {
-        Item item = factory.apply(settings.setId(key));
-        return Registry.register(BuiltInRegistries.ITEM, key, item);
-    }
-
-    public static Item register(ToolMaterial material, int attackDamage, float attackSpeed, String materialname, boolean isFireproof) {
-        return register((settings) -> new PaxelItem(material, attackDamage, attackSpeed, settings), materialname, isFireproof);
-    }
-
-    public static Item register(ToolMaterial material, int attackDamage, float attackSpeed, String materialname) {
-        return register((settings) -> new PaxelItem(material, attackDamage, attackSpeed, settings), materialname, false);
+        Item item = Registry.register(BuiltInRegistries.ITEM, key, factory.apply(settings.setId(key)));
+        items.add(item);
+        return item;
     }
 }

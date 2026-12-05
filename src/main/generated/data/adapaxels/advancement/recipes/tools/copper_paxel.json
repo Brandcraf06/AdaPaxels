@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "adapaxels:copper_paxel"
+        "recipes": "adapaxels:copper_paxel"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

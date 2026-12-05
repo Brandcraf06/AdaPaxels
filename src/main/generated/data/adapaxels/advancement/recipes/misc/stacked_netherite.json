@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "adapaxels:stacked_netherite"
+        "recipes": "adapaxels:stacked_netherite"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

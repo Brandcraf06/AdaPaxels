@@ -1,7 +1,7 @@
 package com.brand.adapaxels.datagen.provider.language;
 
-import com.brand.adapaxels.content.AdapaxelsItemGroup;
-import com.brand.adapaxels.content.AdapaxelsItems;
+import com.brand.adapaxels.content.AdaPaxelsItemGroup;
+import com.brand.adapaxels.content.AdaPaxelsItems;
 import com.brand.adapaxels.content.paxels.Paxels;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
@@ -22,8 +22,8 @@ public class AdaPaxelsLangEnProvider extends FabricLanguageProvider {
     @Override
     public void generateTranslations(HolderLookup.Provider registriesFuture, TranslationBuilder translationBuilder) {
 
-        translationBuilder.add(AdapaxelsItemGroup.ADAPAXELS_GROUP, "Paxels");
-        translationBuilder.add(AdapaxelsItems.STACKED_NETHERITE, "Stacked Netherite");
+        translationBuilder.add(AdaPaxelsItemGroup.ADAPAXELS_GROUP, "Paxels");
+        translationBuilder.add(AdaPaxelsItems.STACKED_NETHERITE, "Stacked Netherite");
         addPaxel(translationBuilder, Paxels.WOOD, "Wooden");
         addPaxel(translationBuilder, Paxels.STONE, "Stone");
         addPaxel(translationBuilder, Paxels.COPPER, "Copper");

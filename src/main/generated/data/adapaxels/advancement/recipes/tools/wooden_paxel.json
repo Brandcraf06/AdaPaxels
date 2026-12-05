@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "adapaxels:wooden_paxel"
+        "recipes": "adapaxels:wooden_paxel"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

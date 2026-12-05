@@ -9,13 +9,13 @@ import net.minecraft.tags.BlockTags;
 import java.util.concurrent.CompletableFuture;
 
 public class AdaPaxelsBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
-    public AdaPaxelsBlockTagProvider(FabricPackOutput dataOutput, CompletableFuture<HolderLookup.Provider> registriesFuture) {
-        super(dataOutput, registriesFuture);
+    public AdaPaxelsBlockTagProvider(FabricPackOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
+        super(output, registriesFuture);
     }
 
     @Override
     protected void addTags(HolderLookup.Provider arg) {
-        this.valueLookupBuilder(APBlockTags.MINEABLE_WITH_PAXEL)
+        this.builder(APBlockTags.MINEABLE_WITH_PAXEL)
                 .forceAddTag(BlockTags.MINEABLE_WITH_PICKAXE)
                 .forceAddTag(BlockTags.MINEABLE_WITH_AXE)
                 .forceAddTag(BlockTags.MINEABLE_WITH_SHOVEL)

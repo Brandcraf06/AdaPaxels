@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "adapaxels:diamond_paxel"
+        "recipes": "adapaxels:diamond_paxel"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

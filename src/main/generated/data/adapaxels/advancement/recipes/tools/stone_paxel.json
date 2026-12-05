@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "adapaxels:stone_paxel"
+        "recipes": "adapaxels:stone_paxel"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
