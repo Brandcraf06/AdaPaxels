@@ -42,6 +42,10 @@
     {
       "id": "adapaxels:dragon_paxel",
       "required": false
+    },
+    {
+      "id": "adapaxels:rose_gold_paxel",
+      "required": false
     }
   ]
 }

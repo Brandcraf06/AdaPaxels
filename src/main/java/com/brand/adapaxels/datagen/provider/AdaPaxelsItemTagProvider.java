@@ -38,7 +38,8 @@ public class AdaPaxelsItemTagProvider extends FabricTagsProvider.ItemTagsProvide
                 .addOptional(AdaPaxelsIds.SAPPHIRE_PAXEL)
                 .addOptional(AdaPaxelsIds.PERIDOT_PAXEL)
                 .addOptional(AdaPaxelsIds.ENDERITE_PAXEL)
-                .addOptional(AdaPaxelsIds.DRAGON_PAXEL);
+                .addOptional(AdaPaxelsIds.DRAGON_PAXEL)
+                .addOptional(AdaPaxelsIds.ROSE_GOLD_PAXEL);
 
         this.builder(TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath("dragonloot", "explosion_resistant")))
                 .addOptional(AdaPaxelsIds.DRAGON_PAXEL);
