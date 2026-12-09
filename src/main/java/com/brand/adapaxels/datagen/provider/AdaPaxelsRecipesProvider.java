@@ -1,6 +1,6 @@
 package com.brand.adapaxels.datagen.provider;
 
-import com.brand.adapaxels.content.AdapaxelsItems;
+import com.brand.adapaxels.content.AdaPaxelsItems;
 import com.brand.adapaxels.content.paxels.Paxels;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
@@ -34,8 +34,8 @@ public class AdaPaxelsRecipesProvider extends FabricRecipeProvider {
                 offerPaxelRecipe(output, Paxels.GOLDEN, Items.GOLDEN_AXE, Items.GOLDEN_PICKAXE, Items.GOLDEN_SHOVEL, Items.STICK);
                 offerPaxelRecipe(output, Paxels.DIAMOND, Items.DIAMOND_AXE, Items.DIAMOND_PICKAXE, Items.DIAMOND_SHOVEL, Items.STICK);
                 offerPaxelRecipe(output, Paxels.NETHERITE, Items.NETHERITE_AXE, Items.NETHERITE_PICKAXE, Items.NETHERITE_SHOVEL, Items.STICK);
-                offerSmithingUpgradeRecipe(output, Paxels.DIAMOND, Paxels.NETHERITE, AdapaxelsItems.STACKED_NETHERITE);
-                shapeless(RecipeCategory.MISC, AdapaxelsItems.STACKED_NETHERITE).requires(Items.NETHERITE_INGOT).requires(Items.NETHERITE_INGOT).requires(Items.NETHERITE_INGOT).unlockedBy(getHasName(Items.NETHERITE_INGOT), has(Items.NETHERITE_INGOT)).save(output);
+                offerSmithingUpgradeRecipe(output, Paxels.DIAMOND, Paxels.NETHERITE, AdaPaxelsItems.STACKED_NETHERITE);
+                shapeless(RecipeCategory.MISC, AdaPaxelsItems.STACKED_NETHERITE).requires(Items.NETHERITE_INGOT).requires(Items.NETHERITE_INGOT).requires(Items.NETHERITE_INGOT).unlockedBy(getHasName(Items.NETHERITE_INGOT), has(Items.NETHERITE_INGOT)).save(output);
             }
 
             public void offerPaxelRecipe(RecipeOutput exporter, ItemLike output, ItemLike axe, ItemLike pickaxe, ItemLike shovel, ItemLike rod) {

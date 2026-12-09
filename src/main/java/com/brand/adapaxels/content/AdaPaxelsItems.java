@@ -12,7 +12,7 @@ import net.minecraft.world.item.Items;
 
 import java.util.function.Function;
 
-public class AdapaxelsItems {
+public class AdaPaxelsItems {
 
     public static final Item STACKED_NETHERITE = register("stacked_netherite", Item::new, (new Item.Properties().stacksTo(64).fireResistant()));
 

@@ -2,7 +2,7 @@ package com.brand.adapaxels.content.paxels;
 
 
 import com.brand.adapaxels.AdaPaxels;
-import com.brand.adapaxels.content.AdapaxelsItemGroup;
+import com.brand.adapaxels.content.AdaPaxelsItemGroup;
 import com.brand.adapaxels.content.paxels.base.PaxelItem;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.fabricmc.loader.api.FabricLoader;
@@ -69,7 +69,7 @@ public class Paxels {
             ROSE_GOLD = register(PaxelsMaterials.ROSE_GOLD, 1, -2.8f, "rose_gold");
         }
 
-        CreativeModeTabEvents.modifyOutputEvent(AdapaxelsItemGroup.ADAPAXELS_GROUP).register(content -> {
+        CreativeModeTabEvents.modifyOutputEvent(AdaPaxelsItemGroup.ADAPAXELS_GROUP).register(content -> {
             for (Item item : items) {
                 content.accept(item);
             }

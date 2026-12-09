@@ -11,7 +11,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 
-public class AdapaxelsItemGroup {
+public class AdaPaxelsItemGroup {
 
     public static final ResourceKey<CreativeModeTab> ADAPAXELS_GROUP = ResourceKey.create(Registries.CREATIVE_MODE_TAB, AdaPaxels.id("adapaxels_group"));
 
