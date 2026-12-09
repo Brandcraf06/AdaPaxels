@@ -36,17 +36,18 @@ public class Paxels {
     public static Item PERIDOT;
     public static Item ENDERITE;
     public static Item DRAGON;
+    public static Item ROSE_GOLD;
 
     public static void init() {
 
-        // Adabranium https://www.curseforge.com/minecraft/mc-mods/adabranium
+        // Adabranium https://www.curseforge.com/minecraft/mc-mods/adabranium - 26.1
         if (isModLoaded("adabranium")) {
             VIBRANIUM = register(AdaPaxelsIds.VIBRANIUM_PAXEL, paxel(PaxelsMaterials.VIBRANIUM, 1, -2.8f));
             ADAMANTIUM = register(AdaPaxelsIds.ADAMANTIUM_PAXEL, paxel(PaxelsMaterials.ADAMANTIUM, 1, -2.8f));
             NETHER_BRICK = register(AdaPaxelsIds.NETHER_PAXEL, paxel(new Item.Properties().fireResistant(), PaxelsMaterials.NETHER_BRICK, 1, -2.8f));
         }
 
-        // Tech Reborn https://www.curseforge.com/minecraft/mc-mods/techreborn
+        // Tech Reborn https://www.curseforge.com/minecraft/mc-mods/techreborn - 26.4
         if (isModLoaded("techreborn")) {
             BRONZE = register(AdaPaxelsIds.BRONZE_PAXEL, paxel(PaxelsMaterials.BRONZE, -2, -2.8f));
             RUBY = register(AdaPaxelsIds.RUBY_PAXEL, paxel(PaxelsMaterials.RUBY, -2, -2.8f));
@@ -54,14 +55,18 @@ public class Paxels {
             PERIDOT = register(AdaPaxelsIds.PERIDOT_PAXEL, paxel(PaxelsMaterials.PERIDOT, -2, -2.8f));
         }
 
-        // Enderite Mod https://www.curseforge.com/minecraft/mc-mods/enderite-mod-for-fabric
+        // Enderite Mod https://www.curseforge.com/minecraft/mc-mods/enderite-mod-for-fabric - 26.3
         if (isModLoaded("enderitemod")) {
             ENDERITE = register(AdaPaxelsIds.ENDERITE_PAXEL, paxel(new Item.Properties().fireResistant(), PaxelsMaterials.ENDERITE, 1, -2.8f));
         }
 
-        // DragonLoot https://www.curseforge.com/minecraft/mc-mods/dragonloot
+        // DragonLoot https://www.curseforge.com/minecraft/mc-mods/dragonloot - 26.3
         if (isModLoaded("dragonloot")) {
             DRAGON = register(AdaPaxelsIds.DRAGON_PAXEL, paxel(new Item.Properties().fireResistant(), PaxelsMaterials.DRAGON, 1, -2.8f));
+        }
+        // Additional Additions https://modrinth.com/mod/addadd - 26.3
+        if (isModLoaded("additionaladditions")) {
+            ROSE_GOLD = register(AdaPaxelsIds.ROSE_GOLD_PAXEL, paxel(PaxelsMaterials.ROSE_GOLD, 1, -2.8f));
         }
 
         CreativeModeTabEvents.modifyOutputEvent(AdaPaxelsItemGroup.ADAPAXELS_GROUP).register(content -> {

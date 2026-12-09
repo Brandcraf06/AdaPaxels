@@ -40,6 +40,7 @@ public class AdaPaxelsLangEnProvider extends FabricLanguageProvider {
         addPaxel(translationBuilder, Paxels.PERIDOT, "Peridot");
         addPaxel(translationBuilder, Paxels.ENDERITE, "Enderite");
         addPaxel(translationBuilder, Paxels.DRAGON, "Dragon");
+        addPaxel(translationBuilder, Paxels.ROSE_GOLD, "Rose Gold");
 
     }
 }

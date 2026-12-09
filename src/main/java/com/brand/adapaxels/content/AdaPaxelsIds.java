@@ -26,6 +26,7 @@ public class AdaPaxelsIds {
     public static final ResourceKey<Item> PERIDOT_PAXEL = createPaxel("peridot");
     public static final ResourceKey<Item> ENDERITE_PAXEL = createPaxel("enderite");
     public static final ResourceKey<Item> DRAGON_PAXEL = createPaxel("dragon");
+    public static final ResourceKey<Item> ROSE_GOLD_PAXEL = createPaxel("rose_gold");
 
     public static ResourceKey<Item> create(final String name) {
         return ResourceKey.create(Registries.ITEM, AdaPaxels.id(name));
