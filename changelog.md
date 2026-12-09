@@ -1,2 +1,1 @@
-### Updated to **26.1.2**
-* Added Copper Paxel
+* Now supports Additional Additions again

@@ -21,6 +21,8 @@ public class APItemTags {
 
     public static final TagKey<Item> DRAGON_TOOL_MATERIALS = register("dragon_tool_materials");
 
+    public static final TagKey<Item> ROSE_GOLD_TOOL_MATERIALS = register("rose_gold_tool_materials");
+
     private APItemTags() {
     }
 

@@ -1,7 +1,7 @@
 {
   "values": [
     {
-      "id": "adabranium:vibranium_ingot",
+      "id": "#adabranium:vibranium_materials",
       "required": false
     }
   ]

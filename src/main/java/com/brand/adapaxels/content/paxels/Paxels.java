@@ -36,6 +36,7 @@ public class Paxels {
     public static Item PERIDOT;
     public static Item ENDERITE;
     public static Item DRAGON;
+    public static Item ROSE_GOLD;
 
     public static void init() {
 
@@ -62,6 +63,10 @@ public class Paxels {
         // DragonLoot https://www.curseforge.com/minecraft/mc-mods/dragonloot
         if (isModLoaded("dragonloot")) {
             DRAGON = register(PaxelsMaterials.DRAGON, 1, -2.8f, "dragon", true);
+        }
+        // Additional Additions https://modrinth.com/mod/addadd
+        if (isModLoaded("additionaladditions")) {
+            ROSE_GOLD = register(PaxelsMaterials.ROSE_GOLD, 1, -2.8f, "rose_gold");
         }
 
         CreativeModeTabEvents.modifyOutputEvent(AdapaxelsItemGroup.ADAPAXELS_GROUP).register(content -> {

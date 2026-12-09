@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "additionaladditions:rose_gold_axe",
+    "B": "additionaladditions:rose_gold_pickaxe",
+    "C": "additionaladditions:rose_gold_shovel",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "ABC",
+    " S ",
+    " S "
+  ],
+  "result": {
+    "id": "adapaxels:rose_gold_paxel"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "additionaladditions"
+      ]
+    }
+  ]
+}
